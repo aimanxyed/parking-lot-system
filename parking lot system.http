@@ -1,0 +1,6 @@
+@parking_lot_system_HostAddress = http://localhost:5101
+
+GET {{parking_lot_system_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
